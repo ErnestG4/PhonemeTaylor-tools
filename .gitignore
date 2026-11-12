@@ -1,0 +1,28 @@
+# This repository is PhonemeTaylor's voice tools only. The other tools in this folder (DemBoids' birds, the OberVave sweeps)
+# share the folder but aren't part of it: everything is ignored except what's listed here.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/acaclean.py
+!/acadecode.py
+!/flowlearn.py
+!/flowstats.py
+!/rhymegrid.py
+!/rhymelearn.py
+!/rhymeperm.py
+!/rhymewords.py
+!/scat_tables.py
+!/scatalign.py
+!/scatarctic.py
+!/scatchunks.py
+!/scatdrills.py
+!/scatforce.py
+!/scatkit.py
+!/scatlpc.py
+!/scattune.py
+!/scatvocab.py
+!/scatwordalign.py
+!/scatwords.py
+!/vocabstats.py
+__pycache__/
