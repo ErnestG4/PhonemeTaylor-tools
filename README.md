@@ -1,6 +1,8 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
 # PhonemeTaylor's voice tools
 
+Free, made to share, not for sale.
+
 The tools behind PhonemeTaylor (the FM-1 firmware in `../firmware/phonemetaylor-fw/`): they turn recordings with words into LPC syllable
 kits, learn a rapper's vocabulary from lyrics, and measure flow and rhyme. All AGPL-3.0-or-later (`LICENSE`). Run them with `python3 -I`
 (they find each other beside this file) in a Python with numpy, scipy and soundfile; `scatwords.py` also needs torch and transformers.
@@ -24,11 +26,20 @@ kits, learn a rapper's vocabulary from lyrics, and measure flow and rhyme. All A
   shuffles. `rhymelearn.py`: an earlier attempt to hear rhymes without words (it didn't work; kept for the record).
 - `vocabstats.py`: whether a vocabulary makes PhonemeTaylor talk like its rapper.
 
-## Others' work in here, and data that isn't
+## Credits, others' work in here, and data that isn't
 
-- `scat_tables.py` holds tables from Mutable Instruments' Plaits (Emilie Gillet, MIT), with their notice kept inside this AGPL project.
-- Not in this repository, fetched when needed and kept in `~/.cache/phonemetaylor/`: the CMU Pronouncing Dictionary (BSD-style), CMU ARCTIC
-  voices (free for any use with CMU's notice kept, modifications marked), and the trained aligner. Whisper's weights (MIT) come from
-  Hugging Face.
-- Recordings, transcripts, kits and vocabularies made from other people's records are private study material, kept outside any repository
-  meant to be shared.
+- `scat_tables.py` holds tables from Mutable Instruments' **Plaits** by **Emilie Gillet** (MIT), with their notice kept inside this AGPL
+  project. `scatlpc.py` follows Plaits' LPC coding.
+- The aligner is trained from **CMU ARCTIC** (John Kominek and Alan W Black, Carnegie Mellon University) and its Festival labels; words go to
+  sounds through the **CMU Pronouncing Dictionary** (Carnegie Mellon University, BSD-style). Neither is in this repository: they're fetched
+  when needed and kept in `~/.cache/phonemetaylor/`, with the trained aligner.
+- Transcription is **OpenAI's Whisper** (MIT), run locally through Hugging Face transformers.
+- The Mandarin side uses **THCHS-30** (Dong Wang and Xuewei Zhang, Tsinghua University, via OpenSLR), not included.
+- The rap studies these tools were built on learned from the acapellas and words of **El-P**, **Aesop Rock** and **MF DOOM**. Their
+  recordings, transcripts, and the kits and vocabularies made from them, are private study material, kept out of this and every shared
+  repository; only statistics from them appear in PhonemeTaylor.
+
+## If something here is yours
+
+If you hold rights in anything in this repository and want it credited differently, changed or taken down, open an issue and it will be
+done.
