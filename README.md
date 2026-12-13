@@ -25,6 +25,8 @@ kits, learn a rapper's vocabulary from lyrics, and measure flow and rhyme. All A
 - `rhymewords.py`: rhyme density from the words. `rhymegrid.py`, `rhymeperm.py`: how far apart rhymes come back, in sixteenths, against
   shuffles. `rhymelearn.py`: an earlier attempt to hear rhymes without words (it didn't work; kept for the record).
 - `vocabstats.py`: whether a vocabulary makes PhonemeTaylor talk like its rapper.
+- `voicemerge.py`: several speakers made into one voice's material: vocal tract (from their formants), recording colour and loudness
+  evened out toward their average, then pooled for `scatkit.py`.
 
 ## Credits, others' work in here, and data that isn't
 

@@ -25,4 +25,5 @@
 !/scatwordalign.py
 !/scatwords.py
 !/vocabstats.py
+!/voicemerge.py
 __pycache__/
