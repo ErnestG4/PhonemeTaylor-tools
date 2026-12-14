@@ -12,6 +12,8 @@
 !/rhymelearn.py
 !/rhymeperm.py
 !/rhymestack.py
+!/rhymethreads.py
+!/threadfit.py
 !/rhymewords.py
 !/scat_tables.py
 !/scatalign.py
